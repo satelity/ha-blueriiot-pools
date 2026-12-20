@@ -1,0 +1,12 @@
+{
+  "domain": "blueriiot_pools",
+  "name": "Blue Riiot Pools",
+  "version": "1.0.0",
+  "documentation": "https://github.com/satelity/homelab-skripte",
+  "issue_tracker": "https://github.com/satelity/homelab-skripte/issues",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "iot_class": "cloud_polling",
+  "requirements": ["aws-request-signer>=1.1"]
+}
