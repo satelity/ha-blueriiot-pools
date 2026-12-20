@@ -40,7 +40,7 @@ class BlueRiiotClient:
         signer = AwsRequestSigner(AWS_REGION, cr["access_key"], cr["secret_key"], AWS_SERVICE)
         h.update(signer.sign_with_headers("GET", BASE_URL + endpoint, h))
         h["X-Amz-Security-Token"] = cr["session_token"]
-        async with self._s.get(BASE_URL + endpoint, headers=h, ssl=False) as r:
+        async with self._s.get(BASE_URL + endpoint, headers=h) as r:
             if r.status != 200:
                 raise RuntimeError(f"{endpoint}: HTTP {r.status}")
             return await r.json()
